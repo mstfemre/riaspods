@@ -3,7 +3,7 @@
 # iPhone-like connect card. Based on LibrePods (GPL-3.0) by Kavish Devar.
 pkgname=riaspods
 pkgver=1.0.7
-pkgrel=1
+pkgrel=2
 pkgdesc="AirPods control with a liquid glass UI and connect animation (based on LibrePods)"
 arch=('x86_64')
 license=('GPL-3.0-only')

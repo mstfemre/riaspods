@@ -34,7 +34,7 @@ The Bluetooth link is usually up within a second.
 
 **Made to look good and stay light**
 - A real-time 3D model of the buds and case (Qt Quick 3D), with glass panels and
-  macOS-style window lights
+  a single hide-to-tray button in place of a titlebar
 - The 3D view only draws while it's moving and is capped at 60 fps, even on a 240 Hz
   screen. Hidden in the tray it uses no CPU.
 - After the first time, the window opens in about 20–80 ms

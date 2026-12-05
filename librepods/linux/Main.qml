@@ -219,30 +219,28 @@ ApplicationWindow {
     }
 
     // ---------- window controls ----------
-    // The window has no titlebar of its own (Hyprland's hyprbars is turned off for it in
-    // ~/.config/hypr/rules.lua), so the top strip moves the window and carries the
-    // macOS-style lights.
     Item {
-        id: titleStrip
         z: 10
         anchors.top: parent.top
         anchors.left: parent.left
         anchors.right: parent.right
         height: 30
 
-        DragHandler {
-            target: null
-            onActiveChanged: if (active) mainWindow.startSystemMove()
+        HideToTrayButton {
+            id: trayButton
+            x: 10
+            anchors.verticalCenter: parent.verticalCenter
+            onClicked: mainWindow.visible = false
         }
 
-        TrafficLights {
-            x: 14
-            anchors.verticalCenter: parent.verticalCenter
-            anchors.verticalCenterOffset: 2
-            active: mainWindow.active
-            onCloseClicked: mainWindow.visible = false
-            // A tray app: "minimize" puts it back in the tray, like closing.
-            onMinimizeClicked: mainWindow.visible = false
+        Item {
+            anchors.left: trayButton.right
+            anchors.right: parent.right
+            height: parent.height
+            DragHandler {
+                target: null
+                onActiveChanged: if (active) mainWindow.startSystemMove()
+            }
         }
     }
 
