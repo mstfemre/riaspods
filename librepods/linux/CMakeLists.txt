@@ -66,7 +66,7 @@ qt_add_qml_module(librepods
         SegmentedControl.qml
         Icon.qml
         KeysQRDialog.qml
-        HideToTrayButton.qml
+        TrafficLights.qml
     RESOURCES
         maps/studio.png
         maps/textureData.png

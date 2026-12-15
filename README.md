@@ -11,7 +11,7 @@ Built for AirPods Pro 3 on Arch Linux and Hyprland. Based on [LibrePods](https:/
 ![Wayland](https://img.shields.io/badge/Wayland-Hyprland-58E1FF)
 ![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 
-<img src="docs/screenshots/hero.png" alt="RiasPods main window and connect card" width="760">
+<img src="docs/screenshots/hero-dark.png" alt="RiasPods main window and connect card" width="760">
 
 </div>
 
@@ -34,7 +34,7 @@ The Bluetooth link is usually up within a second.
 
 **Made to look good and stay light**
 - A real-time 3D model of the buds and case (Qt Quick 3D), with glass panels and
-  a single hide-to-tray button in place of a titlebar
+  macOS-style window lights
 - The 3D view only draws while it's moving and is capped at 60 fps, even on a 240 Hz
   screen. Hidden in the tray it uses no CPU.
 - After the first time, the window opens in about 20–80 ms
@@ -44,7 +44,7 @@ The Bluetooth link is usually up within a second.
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/connect-card.png" alt="Connect card" width="380"><br><sub>Connect card, shown as the lid opens</sub></td>
-    <td align="center"><img src="docs/screenshots/settings.png" alt="Settings" width="420"><br><sub>Settings</sub></td>
+    <td align="center"><img src="docs/screenshots/settings-dark.png" alt="Settings" width="420"><br><sub>Settings</sub></td>
   </tr>
 </table>
 
